@@ -10,13 +10,13 @@
     "lib": "lib"
   },
   "scripts": {
-    "build": "gulp build --verbose",
+    "build": "gulp build --prod",
     "deploy": "npx gulp deploy",
     "deploy:gulp": "npx gulp deploy",
     "watch:eleventy": "npx @11ty/eleventy --ignore-initial --incremental --serve",
     "watch:sass": "sass --watch src/assets/scss:www/css",
     "watch:js": "gulp watch",
-    "watch": "npm-run-all watch:*",
+    "dev": "npm-run-all watch:*",
     "start": "npm-run-all --parallel watch:*",
     "test": "echo \"Error: no test specified\" && exit 1",
     "metrics": "node metrics/metrics.js",
