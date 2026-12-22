@@ -34,7 +34,7 @@
       width: $logo-size;
       height: $logo-size;
     }
-  }
+   }
 
   a.nav-top {
     position: fixed;
@@ -50,6 +50,7 @@
 
   #menu {
     display: flex;
+    gap: var(--gutter);
 
     a {
       -webkit-backface-visibility: hidden;

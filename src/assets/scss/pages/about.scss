@@ -81,7 +81,7 @@ body.about {
     padding-top: var(--gutter-xl);
     padding-bottom: var(--gutter-xl);
     img {
-      border-radius: var(--border-radius);
+      border-radius: var(--radius);
     }
   }
 
@@ -101,17 +101,21 @@ body.about {
       li {
         padding: var(--gutter) 1rem var(--gutter) var(--gutter);
         transition: background lib.$speed lib.$easing;
-        &:nth-of-type(1) {
-          border-right: 1px solid var(--accent-background);
-          border-bottom: 1px solid var(--accent-background);
-        }
-        &:nth-of-type(2) {
-          border-bottom: 1px solid var(--accent-background);
-        }
-        &:nth-of-type(3) {
-          border-right: 1px solid var(--accent-background);
-        }
-        &:nth-of-type(4) {
+        // &:nth-of-type(1) {
+        //   border-right: 1px solid var(--accent-background);
+        //   border-bottom: 1px solid var(--accent-background);
+        // }
+        // &:nth-of-type(2) {
+        //   border-bottom: 1px solid var(--accent-background);
+        // }
+        // &:nth-of-type(3) {
+        //   border-right: 1px solid var(--accent-background);
+        // }
+        // &:nth-of-type(4) {
+        // }
+        @media (orientation: portrait) {
+          grid-column: span 12;
+          padding-inline: 0;
         }
 
         &:hover {
@@ -127,9 +131,6 @@ body.about {
       }
       // scroll-snap-align: center;
       @media (orientation: landscape) {
-      }
-      @media (orientation: portrait) {
-        // align-content: center;
       }
     }
   }
