@@ -12,12 +12,11 @@
   "scripts": {
     "build": "gulp build --prod",
     "deploy": "npx gulp deploy",
-    "deploy:gulp": "npx gulp deploy",
     "watch:eleventy": "npx @11ty/eleventy --ignore-initial --incremental --serve",
-    "watch:sass": "sass --watch src/assets/scss:www/css",
+    "watch:sass": "npx sass --watch src/assets/scss:www/css",
     "watch:js": "gulp watch",
-    "dev": "npm-run-all watch:*",
-    "start": "npm-run-all --parallel watch:*",
+    "dev": "npm-run-all --parallel watch:*",
+    "start": "npm-run-all watch:*",
     "test": "echo \"Error: no test specified\" && exit 1",
     "metrics": "node metrics/metrics.js",
     "metrics:test": "node --test metrics/test/parse.test.js"
