@@ -27,6 +27,7 @@ function intersectionCallback(entries, observer) {
         if(entry.target.id === 'header') {
             // console.log('Header visibility changed:', entry.isIntersecting);
             document.querySelector('.nav-top').classList.toggle('hide',entry.isIntersecting);
+            document.querySelector('.nav-subnav').classList.toggle('hide',entry.isIntersecting);
         } else {
             // console.log('Element entered viewport:', entry.target.id);
             entry.target.classList.toggle('in',entry.isIntersecting);

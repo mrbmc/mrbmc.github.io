@@ -45,6 +45,9 @@
     padding: .19rem;
     transition: transform lib.$speed lib.$easing;
     transform-origin: 50% 0% 0;
+    @media (max-width: lib.$breakpoint) {
+      bottom: var(--gutter);
+    }
   }
 
   #menu {
@@ -77,3 +80,27 @@
   }
 }
 
+a.nav-subnav {
+  position: fixed;
+  right: var(--gutter);
+  bottom: var(--gutter);
+  z-index: 20;
+  padding: .38rem;
+  width: 1.24rem;
+  height: 1.24rem;
+  border-radius: var(--radius-xl);
+  @include lib.glass();
+  display: none;
+
+  @media (prefers-color-scheme: dark) {
+    img {
+      filter: invert(1) hue-rotate(180deg);
+    }      
+  }
+}
+
+header:has(+ main>.sticky-nav) a.nav-subnav {
+  @media (max-width: lib.$breakpoint) {
+    display: block;
+  }
+}

@@ -9,7 +9,8 @@
   box-sizing: border-box;
   width: fit-content;
   max-width: 100%;
-  margin: 0 auto var(--gutter);// -2.375em
+  padding-inline: 0;
+  margin: 0 auto var(--gutter);
   border-radius: var(--radius-xl);
   @include lib.glass();
   background: none;
@@ -95,19 +96,21 @@
   }
 
   @media (orientation: portrait) {
+    box-sizing: border-box;
     position: fixed;
-    top: 0.5rem;
-    width: calc(100vw - 6rem);
+    top: inherit;
+    bottom: var(--gutter);
+    width: calc(100vw - (var(--gutter)*6));
+    left: calc(var(--gutter)*3);
     margin: 0;
-    left: 3rem;
     flex-direction: column;
     border-radius: var(--radius);
-    transform: translateY(-50vh);
+    transform: translateY(50vh);
     opacity: 0;
     transition: opacity lib.$speed ease-out, transform lib.$speed ease-in;
     box-shadow: lib.$shadow;
 
-    &.in {
+    &.in,&:target{
         transition: opacity lib.$speed ease-in, transform lib.$speed ease-out;
         transform: translateY(0);
         opacity: 1;
@@ -145,24 +148,3 @@
   }
 
 }
-a.nav-subnav {
-  position: fixed;
-  right: .38rem;
-  top: .38rem;
-  z-index: 20;
-  padding: .38rem;
-  width: 1.24rem;
-  height: 1.24rem;
-  border-radius: var(--radius-xl);
-  @include lib.glass();
-
-  @media (orientation: landscape) {
-    display: none;
-  }
-  @media (prefers-color-scheme: dark) {
-    img {
-      filter: invert(1) hue-rotate(180deg);
-    }      
-  }
-}
-
