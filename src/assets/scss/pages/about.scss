@@ -152,7 +152,7 @@ body.about {
 
 #CCC-graphic {
   border: 1px solid var(--border-color);
-  border-radius: var(--border-radius);
+  border-radius: var(--radius);
   list-style: none;
   li {
     text-align: center;
@@ -195,7 +195,7 @@ ul.timeline {
       $bullet-size: .62rem;
       width: $bullet-size;
       height: $bullet-size;
-      border-radius: var(--border-radius);
+      border-radius: var(--radius);
       margin: 0 lib.$gutter 0 calc((lib.$gutter * -1) - ($bullet-size * .5) - 1px);
       background: var(--muted-foreground);
     }

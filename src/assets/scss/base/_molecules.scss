@@ -5,7 +5,7 @@
     width: 100%;
     padding: var(--gutter);
     // border: 1px solid var(--border-color);
-    border-radius: var(--border-radius-xl);
+    border-radius: var(--radius-xl);
     box-shadow: lib.$shadow;
     background: var(--card-background);
     color: var(--card-foreground);
@@ -18,7 +18,7 @@
 .well {
   box-sizing: border-box;
   padding: var(--gutter);
-  border-radius: var(--border-radius-xl);
+  border-radius: var(--radius-xl);
   box-shadow: lib.$shadow-inset;
 
   background: var(--muted-background);
@@ -69,7 +69,7 @@ blockquote,.blockquote {
 
     display: inline-block;
     padding: .5em var(--gutter);
-    border-radius: var(--border-radius);
+    border-radius: var(--radius);
     text-decoration: none;
     border: none;
     // box-shadow: inset 0px 1px 1px 0px var(--white-semi), lib.$shadow;
@@ -195,7 +195,7 @@ details {
     padding: .25rem;
     font-size: 0.81rem;
     border: 1px solid var(--border-color);
-    border-radius: var(--border-radius);
+    border-radius: var(--radius);
     box-shadow: lib.$shadow;
     background: var(--card-background);
     color: var(--card-foreground);
@@ -224,7 +224,7 @@ ul.tags {
       background: var(--accent-background);
       color: var(--accent-foreground);
       text-decoration: none;
-      border-radius: var(--border-radius);
+      border-radius: var(--radius);
     }
   }
 }

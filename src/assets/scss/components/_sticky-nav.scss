@@ -10,7 +10,7 @@
   width: fit-content;
   max-width: 100%;
   margin: 0 auto var(--gutter);// -2.375em
-  border-radius: var(--border-radius-xl);
+  border-radius: var(--radius-xl);
   @include lib.glass();
   background: none;
 
@@ -25,10 +25,10 @@
     overflow: hidden;
 
     &:first-of-type {
-      border-radius: var(--border-radius-xl) 0 0 var(--border-radius-xl);
+      border-radius: var(--radius-xl) 0 0 var(--radius-xl);
     }
     &:last-of-type {
-      border-radius: 0 var(--border-radius-xl) var(--border-radius-xl) 0;
+      border-radius: 0 var(--radius-xl) var(--radius-xl) 0;
     }
 
     a {
@@ -101,7 +101,7 @@
     margin: 0;
     left: 3rem;
     flex-direction: column;
-    border-radius: var(--border-radius);
+    border-radius: var(--radius);
     transform: translateY(-50vh);
     opacity: 0;
     transition: opacity lib.$speed ease-out, transform lib.$speed ease-in;
@@ -118,10 +118,10 @@
 
     &>li {
       &:first-of-type {
-        border-radius: var(--border-radius) var(--border-radius) 0 0;
+        border-radius: var(--radius) var(--radius) 0 0;
       }
       &:last-of-type {
-        border-radius: 0 0 var(--border-radius) var(--border-radius);
+        border-radius: 0 0 var(--radius) var(--radius);
       }
       a {
         line-height: 3em;
@@ -153,7 +153,7 @@ a.nav-subnav {
   padding: .38rem;
   width: 1.24rem;
   height: 1.24rem;
-  border-radius: var(--border-radius-xl);
+  border-radius: var(--radius-xl);
   @include lib.glass();
 
   @media (orientation: landscape) {

@@ -129,7 +129,7 @@ body.project {
                 max-width: calc(100vw - var(--gutter-xl));
                 object-fit: cover;
                 // object-position: 50% 0%;
-                border-radius: var(--border-radius);
+                border-radius: var(--radius);
             }
             video {
                 object-fit: contain;
