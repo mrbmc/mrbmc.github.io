@@ -43,6 +43,7 @@ img.full-width {
     grid-column-gap: var(--gutter);
     grid-row-gap: var(--gutter-xl);
     grid-auto-flow: row;
+    align-items: start;
 
     &>* {
         box-sizing: border-box;

@@ -1,11 +1,15 @@
 @use '../library' as lib;
 
+@use "../components/project-list";
+
 body.home {
   #header {
     .nav-home {
-      display: flex;
-      width: fit-content;
-      gap: 1em;
+      @media (min-width: lib.$breakpoint) {
+        display: flex;
+        width: fit-content;
+        gap: 1em;
+      }
     }
   }
 
@@ -40,28 +44,6 @@ body.home {
   h2 {
     margin-top: 0;
     transition-delay: (lib.$speed * .5);
-  }
-  .project-list {
-    margin-bottom: var(--gutter-xl);
-    transition-delay: (lib.$speed * 1);
-    .project {
-      border-radius: 1.5em;
-      overflow: hidden;
-      header {
-        display: none;
-      }
-      p.figure {
-        margin: 0;
-        a{
-          display: block;
-        }
-        img {
-          display: block;
-          aspect-ratio: 16/9;
-          object-fit: cover;
-        }
-      }
-    }
   }
 
   @media (orientation: portrait) {

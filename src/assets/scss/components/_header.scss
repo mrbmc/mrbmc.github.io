@@ -5,7 +5,7 @@
 
   box-sizing: border-box;
   z-index: 100;
-  padding: 0 0.5rem;
+  padding: 0 var(--gutter);
   height: var(--navbar-height);
   width: 100%;
 
@@ -14,10 +14,6 @@
   align-items: center;
 
   transition: top lib.$speed lib.$easing;
-
-  @media (orientation: portrait) {
-    margin-left: 0;
-  }
 
   a {
     font-family: lib.$navbar-font-family;
@@ -45,7 +41,7 @@
     z-index: 20;
     margin-left: -0.19rem;
     @include lib.glass();
-    border-radius: var(--border-radius-xl);
+    border-radius: var(--radius-xl);
     box-sizing: content-box;
     padding: .19rem;
     transition: transform lib.$speed lib.$easing;
@@ -60,9 +56,8 @@
       -webkit-tap-highlight-color: transparent;
       transition: all lib.$speed lib.$easing;
       padding: 0 calc(var(--gutter) * .5);
-      border-radius: var(--border-radius);
+      border-radius: var(--radius);
       text-decoration: none;
-      margin-left: var(--gutter);
       
       &:hover {
         background: var(--muted-background);
@@ -76,10 +71,6 @@
       &.active {
         background: var(--accent-background);
         color: var(--accent-foreground);
-      }
-
-      @media (orientation: portrait) {
-        margin-left: var(--gutter);
       }
 
     }
