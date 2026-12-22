@@ -18,15 +18,15 @@
 :root {
     // PRIMITIVE TOKENS
     // ------------------------------------------------------------
-    --black-semi:       #{lib.$neutral-05}CC;
+    --black-semi:       #{lib.$neutral-05}66;
     --black:            #{lib.$neutral-05};
     --off-black:        #{lib.$neutral-10};
-    --gray-dark:        #{lib.$neutral-20};
-    --gray-mid:         #{lib.$neutral-40};
+    --gray-dark:        #{lib.$neutral-30};
+    --gray-mid:         #{lib.$neutral-50};
     --gray-light:       #{lib.$neutral-90};
     --off-white:        #{lib.$neutral-95};
     --white:            #{lib.$neutral-100};
-    --white-semi:       #{lib.$neutral-100}CC;
+    --white-semi:       #{lib.$neutral-100}80;
 
     --primary:          #{lib.$primary};
     --secondary:        #{lib.$secondary};
@@ -41,28 +41,28 @@
     // ------------------------------------------------------------
     --body-background:       var(--off-white);
     --body-foreground:       var(--gray-dark);
-    --body-emphasized:       var(--off-black);
+    --body-emphasized:       var(--black);
 
     --card-background:       var(--white);
     --card-foreground:       var(--gray-dark);
-    --card-emphasized:       var(--off-black);
+    --card-emphasized:       var(--black);
 
     --muted-background:      var(--gray-light);
     --muted-foreground:      var(--gray-mid);
     --muted-emphasized:      var(--black);
 
-    --accent-background:       var(--gray-dark);
-    --accent-foreground:       var(--off-white);
+    --accent-background:       var(--off-black);
+    --accent-foreground:       var(--gray-light);
     --accent-emphasized:       var(--white);
+    
+        --border-color:          var(--gray-mid);
+     
+        --link-color:            var(--body-foreground);
+        --link-color-hover:      var(--primary);
 
     // theater components are always in dark mode
     --theater-background:    var(--black);
     --theater-foreground:    var(--white);
-
-    --border-color:          var(--gray-mid);
- 
-    --link-color:            var(--primary);
-    --link-color-hover:      var(--secondary);
 
     // GRID & LAYOUT
     // ------------------------------------------------------------
@@ -92,7 +92,7 @@
     // ------------------------------------------------------------
     --navbar-height:                calc(#{lib.$base-line-height} * 2);
     --navbar-background:                var(--white-semi);
-    --navbar-foreground:                var(--off-black);
+    --navbar-foreground:                var(--gray-dark);
     --navbar-emphasized:                var(--black);
     // --navbar-border:                var(--border-color);
     // --navbar-text:                  var(--body-foreground);
@@ -103,31 +103,35 @@
     // --navbar-link-active-color:     var(--body-background);
     // --navbar-link-active-background: var(--body-foreground);
 
-    // @media (orientation: portrait) {
-    //   --margin: var(--gutter);
-    // }
 }
 @media screen and (prefers-color-scheme: dark) {
     :root {
-        --black-semi:   #{lib.$neutral-100}CC;
-        --black:        #{lib.$neutral-100};
-        --off-black:    #{lib.$neutral-95};
-        --gray-dark:    #{lib.$neutral-90};
-        --gray-mid:     #{lib.$neutral-40};
-        --gray-light:   #{lib.$neutral-10};
-        --off-white:    #{lib.$neutral-05};
-        --white:        #{lib.$neutral-0};
-        --white-semi:   #{lib.$neutral-05}CC;
-
         --primary:      #{lib.$primary-inverse};
 
-        // elevate card over muted
-        --card-background:      var(--gray-light);
-        --muted-background:       var(--white);
+        // SEMANTIC TOKENS
+        // ------------------------------------------------------------
+        --body-background:       var(--off-black);
+        --body-foreground:       var(--gray-light);
+        --body-emphasized:       var(--off-white);
 
-        // theater is always dark mode
-        --theater-background:    var(--white);
-        --theater-foreground:    var(--off-black);
+        --card-background:       var(--gray-dark);
+        --card-foreground:       var(--body-foreground);
+        --card-emphasized:       var(--body-emphasized);
+
+        --muted-background:      var(--black);
+        --muted-foreground:      var(--gray-mid);
+        --muted-emphasized:      var(--gray-light);
+
+        --accent-background:       var(--off-white);
+        --accent-foreground:       var(--gray-dark);
+        --accent-emphasized:       var(--black);
+
+        --navbar-background:            var(--black-semi);
+        --navbar-foreground:            var(--gray-light);
+        --navbar-emphasized:            var(--white);
+
+        --border-color:          var(--gray-dark);
+
     };
 }
 ::selection {
@@ -142,4 +146,8 @@ body {
     color: var(--body-foreground);
     overflow-x: hidden;
     overflow-x: clip;
+}
+
+h1,h2,h3,h4,h5,strong {
+    color: var(--body-emphasized);
 }

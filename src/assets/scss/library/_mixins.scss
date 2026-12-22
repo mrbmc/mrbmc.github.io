@@ -35,7 +35,7 @@
 }
 
 @mixin glass {
-  background: var(--white-semi);
+  background: var(--navbar-background);
   -webkit-backdrop-filter: blur(.2rem);
           backdrop-filter: blur(.2rem);
   // border: 1px solid rgba(255,255,255,0.2);
