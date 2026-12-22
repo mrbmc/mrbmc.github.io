@@ -12,6 +12,7 @@
     transition: all lib.$speed lib.$easing;
     column-gap: lib.$gutter;
     position: relative;
+    gap:var(--gutter);
 
     @media (orientation: portrait) {
       flex-direction: column-reverse;

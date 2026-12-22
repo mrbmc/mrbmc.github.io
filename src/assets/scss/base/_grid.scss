@@ -105,11 +105,17 @@
     }
 }
 
+body {
+  max-width: var(--max-grid-width);
+  margin: 0 auto;
+}
+
 body > main {
   position: relative;
   z-index: 1;
   display: grid;
   grid-template-columns: 1fr min(var(--max-line-length), 100%) 1fr;
+  margin-bottom: var(--gutter-xl);
   &>* {
     padding-inline: var(--gutter);
     grid-column: 2;
