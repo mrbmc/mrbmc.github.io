@@ -1,4 +1,4 @@
-{% section "process","full-width hero" %}
+{% section "process","full-bleed hero" %}
 
 ## The Design Process Is Storytelling
 
@@ -27,7 +27,7 @@ And ever since that day <u> Outcomes </u>.{.blockquote}
 The true value of the Story Spine is unlocked when you use it in tandem with other design processes. There are many wonderful design frameworks to guide the design process such as the [Double Diamond](https://www.designcouncil.org.uk/our-resources/the-double-diamond/), [Honeycomb](https://design-thinking.in/honeycomb%2Fdouble-diamond), or [The Loop](https://www.ibm.com/design/thinking/page/framework/loop/)™. These frameworks help designers navigate from ambiguity to clarity through a prescribed sequence of activities. There are more similarities than differences between them.
 
 
-<svg class="full-width" style="margin-top: 2em;margin-bottom:2em;" viewBox="0 0 1681 269" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg class="full-bleed" style="margin-top: 2em;margin-bottom:2em;" viewBox="0 0 1681 269" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect x="133.262" y="3.41409" width="186.461" height="186.461" transform="rotate(45 133.262 3.41409)" stroke="currentColor" stroke-width="2"/>
 <rect x="394.737" y="3.41409" width="186.461" height="186.461" transform="rotate(45 394.737 3.41409)" stroke="currentColor" stroke-width="2"/>
 <path d="M608.376 24.3724L670.818 24.3724L702.039 78.4489L670.818 132.525H608.376L577.155 78.4489L608.376 24.3724Z" stroke="currentColor" stroke-width="2"/>

@@ -61,8 +61,9 @@ Only once revenue was real did the user-facing investment make sense. The creato
 
 We mapped the host journey to align product, design, engineering, marketing, and community management on the same leverage points.
 
-!['Journey Map'](/images/portfolio/btr/btr-customer-experience-map-hosts.png){.full-width}
-Starting A Show{.caption #journeymap}
+!['Journey Map'](/images/portfolio/btr/btr-customer-experience-map-hosts.png)  
+Starting A Show {.caption #journeymap}
+{.full-bleed}
 
 From that map we built features into the authoring tools. **Signal Strength** scored title, description, and intro completeness. **Template Episodes** scaffolded repeatable show structures. Analytics showed the first thirty seconds of an episode determined whether a listener kept going, so the tools focused there.
 
@@ -71,11 +72,11 @@ The dashboard surfaced what hosts cared about most: listen counts. We contextual
 + ![Listens Overview](/images/portfolio/btr/btr-stats-home.png) {.col-6}
 + ![Listens Overview](/images/portfolio/btr/btr-stats-episode.png) {.col-6}
 
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 Cover art was where the host and business interests aligned cleanly. Hosts were subject matter experts, not designers, and their artwork was costing them audience. I directed an outside team of graphic designers to overhaul the top 200 shows, set creative direction, and ran review. Hosts grew their audiences. Advertiser CPMs rose against a better-presented catalog. One intervention served both sides of the rev share.
 
-![New Artwork](/images/portfolio/btr/btr-host-artwork.png){.full-width .addLightbox}
+![New Artwork](/images/portfolio/btr/btr-host-artwork.png){.addLightbox} {.full-bleed}
 
 For the live broadcast, we rebuilt the studio around what UX research and ride-alongs surfaced: hosts need omnipresent state feedback, pre-recorded intros and outros should be treated as content, hosts can't tell which callers want to speak on air, and pre-show promotion is part of the workflow. The art direction borrowed from professional audio and video authoring tools.
 
@@ -83,7 +84,7 @@ For the live broadcast, we rebuilt the studio around what UX research and ride-a
 + !['Pre-Show'](/images/portfolio/btr/btr-studio-pre-show.png) {.col-4 .row-1}
 + !['Ad Break'](/images/portfolio/btr/btr-studio-ad-break.png) {.col-4 .row-1}
 
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 We also gave hosts frame-level control over when and how ads cut into their shows. The editor was a small but pivotal surface: hosts only accepted advertising inside their content because they could place it themselves. The rev share depended on that trust.
 

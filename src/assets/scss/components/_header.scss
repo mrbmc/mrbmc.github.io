@@ -39,7 +39,6 @@
   a.nav-top {
     position: fixed;
     z-index: 20;
-    margin-left: -0.19rem;
     @include lib.glass();
     border-radius: var(--radius-xl);
     box-sizing: content-box;

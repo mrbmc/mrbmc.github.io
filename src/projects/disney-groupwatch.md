@@ -18,7 +18,7 @@ timeline: 2019-2020
 
 Nurturing an innovative feature that connects guests to friends & loved ones from concept through launch to adoption.
 
-<video src="/images/portfolio/disney-groupwatch/GW-Demo_02-24.mp4" autoplay loop muted preload="auto" playsinline type="video/mp4" class="full-width-grid"></video>
+<video src="/images/portfolio/disney-groupwatch/GW-Demo_02-24.mp4" autoplay loop muted preload="auto" playsinline type="video/mp4"></video> {.full-bleed}
 
 * [Discover](#discover) 
 * [Define](#define) 
@@ -40,7 +40,7 @@ Nurturing an innovative feature that connects guests to friends & loved ones fro
 
 Nine months before Disney+ launched we conducted regular research into how families and friends watch content. Our studies taught us how families build a culture around viewing together, how the Disney brand relates to family culture, how families decide (or don't decide) what to watch, and how people are using new technology to stay connected.
 
-![research participants](/images/portfolio/disney-groupwatch/wewatch-interview-participants-5x2.jpg){.full-width}
+![research participants](/images/portfolio/disney-groupwatch/wewatch-interview-participants-5x2.jpg){.full-bleed}
 
 These research studies helped us identify three specific problems we wanted to solve:
 
@@ -100,7 +100,7 @@ The market research we collected along with the previous UX research gave us a f
    GroupWatch will be most used by groups of 2-4 people, as opposed to community viewing (theatre) or massive social viewing party (Twitch).{.card .col-4}
 3. **GroupWatch is additive to existing behaviors**  
    Use mobile devices for communication and TVs for viewing. Tap into existing social norms for planning and watching.{.card .col-4}
-{.hero .grid .full-width-grid style="padding-left: var(--gutter); padding-right: var(--gutter);"}
+{.hero .grid .full-bleed style="padding-left: var(--gutter); padding-right: var(--gutter);"}
 
 ### Objectives & Key Results
 
@@ -114,7 +114,7 @@ Demonstrate Disney’s commitment to innovation and improving the guest experien
 
 * Positive press coverage and guest sentiment  
 * 20% user activation  
-* Increase Recency, Frequency, and Engagement metrics  (churn indicators)
+* Increase Recency, Frequency, and Engagement metrics (churn indicators)
 
 </div>
 
@@ -123,7 +123,7 @@ Demonstrate Disney’s commitment to innovation and improving the guest experien
 
 The biggest design challenge was to **reduce the emotional labor of group "Hosts"**. We knew the invitation flow had to be frictionless and integrate with existing user behaviors.
 
-![Interaction Design for the Invite](/images/portfolio/disney-groupwatch/groupwatch-ixd.jpg){.full-width-grid .addLightbox}
+![Interaction Design for the Invite](/images/portfolio/disney-groupwatch/groupwatch-ixd.jpg){.full-bleed .addLightbox}
 
 
 Interaction design for the invite.{.caption}
@@ -146,7 +146,7 @@ We took cues from our colleagues designing Disney parks and created a "weenie", 
 
 **The Lobby** was our virtual meeting point for guests and hosts. 
 
-![The Lobby](/images/portfolio/disney-groupwatch/disney-groupwatch-devices.png){.full-width-grid .addLightbox}
+![The Lobby](/images/portfolio/disney-groupwatch/disney-groupwatch-devices.png){.full-bleed .addLightbox}
 
 ### Visual Design
 
@@ -154,20 +154,20 @@ Once we had the core invite experience dialed in we moved on to visual design of
 
 1. Visual design started with a broad spectrum of divergent ideas. We began to read-in more designers to the project at this point.
 
-![24 versions of the waiting room](/images/portfolio/disney-groupwatch/groupwatch-visual-v1.jpg){.addLightbox}
+![24 versions of the waiting room](/images/portfolio/disney-groupwatch/groupwatch-visual-v1.jpg){.addLightbox} {.full-bleed}
 
 
 2. We focused on layouts that had the right balance of social and content priority.
 
-![Waiting room layouts that balance social and content](/images/portfolio/disney-groupwatch/groupwatch-visual-v2.jpg){.addLightbox}
+![Waiting room layouts that balance social and content](/images/portfolio/disney-groupwatch/groupwatch-visual-v2.jpg){.addLightbox} {.full-bleed}
 
 3. Engineering leads had been informed of the program but now was the point we dug deep with Client Engineers to identify expensive UI that couldn't be rendered or needed custom components.
 
-![Waiting room layouts that are feasible](/images/portfolio/disney-groupwatch/groupwatch-visual-v3.jpg){.addLightbox}
+![Waiting room layouts that are feasible](/images/portfolio/disney-groupwatch/groupwatch-visual-v3.jpg){.addLightbox} {.full-bleed}
 
 4. Finally, we aligned to the existing visual style as much as possible so the feature would feel native and intentional.
 
-![Waiting room designs that fit our visual language](/images/portfolio/disney-groupwatch/groupwatch-visual-v4.jpg){.addLightbox}
+![Waiting room designs that fit our visual language](/images/portfolio/disney-groupwatch/groupwatch-visual-v4.jpg){.addLightbox} {.full-bleed}
 
 
 ### Motion Design
@@ -216,15 +216,15 @@ Our client and services engineers were concerned that loading the GroupWatch™ 
 + Shipped Design {.col-6 .center}
 + ![TV desired design](/images/portfolio/disney-groupwatch/groupwatch-tv-desired.jpg) {.col-6}
 + ![TV feasible design](/images/portfolio/disney-groupwatch/groupwatch-tv-actual.jpg) {.col-6}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 ### Marketing Collaboration
 
 Leading up to the launch of the feature I was able to collaborate with the Marketing Design team on materials in and out of the product to introduce the feature. Unconstrained by the design system and device technical constraints, they were able to elevate the look of GroupWatch and communicate the value proposition much more effectively.
 
-<video src="/images/portfolio/disney-groupwatch/GWMPT.mp4" controls autoplay loop class="full-width" style="display:block;clear:both;"></video>
+<video src="/images/portfolio/disney-groupwatch/GWMPT.mp4" controls autoplay loop class="full-bleed" style="display:block;clear:both;"></video>
 
-![Marketing designs](/images/portfolio/disney-groupwatch/groupwatch-marketing.png){.full-width .hero}
+![Marketing designs](/images/portfolio/disney-groupwatch/groupwatch-marketing.png){.full-bleed .hero}
 
 ### Public Reception
 
@@ -234,7 +234,7 @@ Fan reception was positive as well although people attempting to watch across di
 
 + ![Press reactions](/images/portfolio/disney-groupwatch/Press.png) {.col-6}
 + ![Social reactions](/images/portfolio/disney-groupwatch/Social.png) {.col-6}
-{.grid .well .full-width}
+{.grid .well .full-bleed}
 
 ### In Market Performance
 

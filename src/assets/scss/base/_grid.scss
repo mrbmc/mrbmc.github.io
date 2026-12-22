@@ -3,38 +3,57 @@
 // ======================================================================
 // GRID
 @mixin fullwidth ($fluid:false) {
-  box-sizing: border-box;
-  width: 100dvw;
-  margin-left: calc(50% - 50dvw);
-  margin-right: calc(50% - 50dvw);
+  // box-sizing: border-box;
+  // width: 100dvw;
+  // margin-left: calc(50% - 50dvw);
+  // margin-right: calc(50% - 50dvw);
 
-  @if $fluid {
-    padding-left: var(--gutter-xl);
-    padding-right: var(--gutter-xl);
-  } @else {
-    padding-left: var(--margin);
-    padding-right: var(--margin);
-  }
+  // @if $fluid {
+  //   padding-left: var(--gutter-xl);
+  //   padding-right: var(--gutter-xl);
+  // } @else {
+  //   padding-left: var(--margin);
+  //   padding-right: var(--margin);
+  // }
 }
 
 //this expands the container to the width of the window
 .full-width, .full-width-90 {
-  @include fullwidth(false);
+  // @include fullwidth(false);
 }
 
 //this expands the grid to fill the container and the window
 .full-width-grid {
-  @include fullwidth(true);
-  @media (orientation: portrait) {
-    padding-left: var(--gutter);
-    padding-right: var(--gutter);
+  // @include fullwidth(true);
+  // @media (orientation: portrait) {
+  //   padding-left: var(--gutter);
+  //   padding-right: var(--gutter);
+  // }
+}
+
+.full-bleed {
+  grid-column: span 4;
+  padding-inline: var(--gutter);
+  box-sizing: border-box;
+  border-radius: 0 !important;
+  &.full-bleed-narrow {
+    &>* {
+      max-width: var(--max-line-length);
+      margin-inline: auto;
+    }
   }
 }
 
-img.full-width {
-  @include fullwidth(true);
-  max-height: 90vh !important;
-  object-fit: contain !important;
+.full-bleed > img {
+  max-height: 90vh;
+  object-fit: contain;
+}
+.full-bleed:has(video) {
+  padding-inline: 0;
+}
+.full-bleed > video {
+  max-height: 90vh;
+  object-fit: cover;
 }
 
 .grid {
@@ -87,12 +106,14 @@ img.full-width {
 }
 
 body > main {
-  box-sizing: content-box;
-  max-width: var(--width);
-  margin: 0 auto;
-  padding: 0 var(--gutter);
   position: relative;
   z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr min(var(--max-line-length), 100%) 1fr;
+  &>* {
+    padding-inline: var(--gutter);
+    grid-column: 2;
+  }
 }
 
 

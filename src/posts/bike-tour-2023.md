@@ -11,7 +11,7 @@ tags:
   - adventure
 ---
 
-<video src="/images/blog/vt-ride-720p.mp4" autoplay autoplay="autoplay" loop mute muted class="full-width">Your browser does not support the video tag.</video>
+<video src="/images/blog/vt-ride-720p.mp4" autoplay autoplay="autoplay" loop mute muted>Your browser does not support the video tag.</video> {.full-bleed}
 
 **ad·ven·ture**  
 */ədˈven(t)SHər/*{.small-type}  
@@ -226,7 +226,7 @@ I never could have done this without the support of my wife. She gave me the tim
 - ![Lodging](/images/blog/vt-tour/IMG_1377.JPG) {.col-6}
 - ![Mass MoCA](/images/blog/vt-tour/IMG_1343.JPG) {.col-6}
 
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 <style type="text/css"> 
 .grid.well img {

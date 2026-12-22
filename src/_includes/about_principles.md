@@ -1,4 +1,4 @@
-{% section "principles" %}
+{% section "principles" "hero full-bleed full-bleed-narrow" %}
 
 ## Design Principles
 

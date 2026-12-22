@@ -1,4 +1,4 @@
-### Recent Highlights{.center #highlights}
++ ## Recent Highlights {#highlights}
 + Launched [Growth Design for Disney+](/portfolio/disney-growth/) & ESPN+ propelling them from **0-126M subscribers in two years**.
 + Scaled a design team at MLB from 2 - 26 people including UX Research, Growth, Sports, and Enterprise SAAS.
 + Co-authored the designer career framework, hiring playbook, and performance tools for Disney leading to a 30% reduction in attrition, and 3x decrease in hiring time.

@@ -40,7 +40,7 @@ Streaming-native consumers had different expectations than cable consumers. They
 
 &nbsp;
 
-![espn+ devices](/images/portfolio/espn/espn-masthead-2x1.jpg)
+![espn+ devices](/images/portfolio/espn/espn-masthead-2x1.jpg) {.full-bleed}
 
 The streaming launch playbook in 2017 was brand-first: ship one design language across iPhone, Android, web, Apple TV, Xbox, and Roku. Brand recognition was the argument.
 
@@ -75,7 +75,7 @@ We pre-resolved entitlement before showing purchase UI. We surfaced the fastest 
 - ![PPV Offer](/images/portfolio/espn/espn-ppv-4.png) {.col-6 .row-2}
 - ![PPV Offer](/images/portfolio/espn/espn-ppv-3b.png) {.col-3 .row-1}
 - ![PPV Offer](/images/portfolio/espn/espn-ppv-3c.png) {.col-3 .row-1}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 PPV grew revenue more than retention. The UFC cohort churned at a higher rate than the base, but each event drove a revenue pulse from a single design move: collapse the time between intent and play. Monthly events compounded MRR even as the cohort cycled out.
 
@@ -121,7 +121,7 @@ The vision and the conviction of the team convinced Disney+ to invest in a new s
 - ![COMBO+](/images/portfolio/espn/starplus-5.png) {.col-4}
 - ![STAR+](/images/portfolio/espn/starplus.jpeg) {.col-4}
 - ![COMBO+](/images/portfolio/espn/starplus-6.png) {.col-4}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 ## ESPN SportsCenter+
 

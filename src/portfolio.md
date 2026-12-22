@@ -12,7 +12,7 @@ eleventyImport:
 	collection: collections.work, 
 	count:10,
 	id: "work", 
-	class: "full-width-grid",
+	class: "full-bleed",
 	summary: false %}
 
 ----

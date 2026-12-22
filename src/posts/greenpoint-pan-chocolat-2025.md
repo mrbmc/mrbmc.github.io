@@ -41,7 +41,7 @@ We select the Pan au Chocolat from 5 highly regarded Greenpoint Bakeries (in alp
 + [Pan Pan Vino Vino](https://www.panpanvinovinobk.com/) {.col-2}
 + [Radio Bakery](https://www.radiobakery.nyc/) {.col-3}
 
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 ### Evaluation Criteria
 

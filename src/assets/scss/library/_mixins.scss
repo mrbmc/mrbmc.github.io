@@ -23,7 +23,9 @@
 @mixin theater() {
   & {
     background: var(--theater-background);
-    color: var(--theater-foreground);
+    * {
+      color: var(--theater-foreground);
+    }
     a {
       color: var(--theater-foreground);
     }   

@@ -1,10 +1,9 @@
 @use '../library' as lib;
 
 #masthead {
-
+    box-sizing: border-box;
     height: calc(100vh - var(--navbar-height));
-    padding-top: var(--gutter);
-    padding-bottom: var(--gutter);
+    padding-block: var(--gutter);
     margin-bottom: var(--gutter-xl);
 
     display: flex;

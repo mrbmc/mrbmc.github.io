@@ -11,12 +11,12 @@ tags:
   - adventure
 ---
 
-<video controls poster="/images/optimized/gapco-potomac-preview-1920.webp" autoplay autoplay="autoplay" loop mute muted class="full-width" playsinline>
+<video controls poster="/images/optimized/gapco-potomac-preview-1920.webp" autoplay autoplay="autoplay" loop mute muted playsinline>
   <img src="/images/blog/gapco-potomac-preview.png" alt="Potomac River">
   <source src="/images/blog/gapco-potomac-lo.mp4" type="video/mp4" media="(max-width: 767px)" playsinline>
   <source src="/images/blog/gapco-potomac-hi.mp4" type="video/mp4" media="(min-width: 768px)" playsinline>
   Your browser does not support the video tag.
-</video>
+</video> {.full-bleed}
 
 This October I rode my bike from Pittsburgh, PA to Washington, DC on the famous [GAP + C&O](#route) trails. I rode the route in four days with overnight stops at motels and inns along the way. It was a chance to enjoy Autumn foliage in the Allegheny hills, and the farmlands of western Maryland. I could also satisfy my wanderlust and thirst for physical challenges that were awakened in my [bike tour of 2023](/blog/bike-tour-2023).
 
@@ -63,7 +63,7 @@ height: 90vh;
 - ![capitol](/images/blog/gapco-capitol.JPG) {.col-4}
 - ![capitol](/images/blog/gapco-lincoln-sunset.JPG) {.col-8}
 
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 <style type="text/css"> 
 .grid.well img {

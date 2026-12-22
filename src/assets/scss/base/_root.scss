@@ -66,13 +66,15 @@
 
     // GRID & LAYOUT
     // ------------------------------------------------------------
-    --width:                 #{lib.$grid-width};
-    --columns:               #{lib.$grid-columns};
-    --gutter:                #{lib.$gutter};
-    --gutter-xl:             calc(var(--gutter) * 2);
-    --margin:                #{lib.$grid-margin};
-    --radius:         calc(var(--gutter) * .25);//#{lib.$gutter * 0.25};
-    --radius-xl:      var(--gutter);
+    --width:                    #{lib.$grid-width};
+    --max-line-length:          48rem;
+    --max-grid-width:           1440px;
+    --columns:                  #{lib.$grid-columns};
+    --gutter:                   #{lib.$gutter};
+    --gutter-xl:                calc(var(--gutter) * 2);
+    --margin:                   #{lib.$grid-margin};
+    --radius:                   calc(var(--gutter) * .5);//#{lib.$gutter * 0.25};
+    --radius-xl:                var(--gutter);
 
     // Defining shadows as a CSS var doesn't work for some reason
     // --shadow: 0 2px 8px var(--accent-background), 0 calc(var(--gutter * .25)) var(--gutter) var(--accent-background);
@@ -90,7 +92,7 @@
 
     // NAVBAR
     // ------------------------------------------------------------
-    --navbar-height:                calc(#{lib.$base-line-height} * 2);
+    --navbar-height:                    calc(#{lib.$base-line-height} * 2);
     --navbar-background:                var(--white-semi);
     --navbar-foreground:                var(--gray-dark);
     --navbar-emphasized:                var(--black);

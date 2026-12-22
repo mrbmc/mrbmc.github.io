@@ -46,7 +46,7 @@ In 2016 we redesigned and relaunched NHL's streaming streaming service across mo
 - ![NHL.tv Highlights](/images/portfolio/nhl/nhl-tv-tvos-favorites.png) {.col-4}
 - ![NHL.tv Highlights](/images/portfolio/nhl/bug-ps4-timestamp-playhead.png) {.col-8 .row-2}
 - ![NHL.tv Highlights](/images/portfolio/nhl/nhl-tv-tvos-player.png) {.col-4}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 ----
 
@@ -61,7 +61,7 @@ Around the league provided a fluid way to watch highlights while keeping an eye 
 - ![Shelf](/images/portfolio/nhl/nhl-aroundtheleague-shelf.jpg) {.col-4}
 - <video src="/images/portfolio/nhl/nhl-around-the-league.mp4" controls mute muted playslinline autoplay></video> {.col-8 .row-2}
 - ![Picture in Picture](/images/portfolio/nhl/nhl-aroundtheleague-pip.jpg) {.col-4}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 ----
 
@@ -88,7 +88,7 @@ We formed a hypothesis that a light redesign of the team home pages (the most vi
 - ![Before](/images/portfolio/nhl/nhl-mobile-video-before.png) {.col-4 .hide}
 - ![After](/images/portfolio/nhl/nhl-mobile-video-after.png){.contain} {.col-start-1 .col-end-6 .row-2}
 - <video src="/images/portfolio/nhl/1a-Mobile-Video-Improvements.mp4" controls playsinline autoplay loop></video> {.col-start-7 .col-end-12 .row-2}
-{.grid .well .full-width}
+{.grid .well .full-bleed}
 
 
 <!-- width:375px;height:750px;display:block;margin:0 auto; -->
@@ -120,7 +120,7 @@ My role as director was assembling the team of designers, prototypers, and resea
 - ![Select Key Plays](/images/portfolio/nhl/gameflow_03.png) {.col-9 .row-2}
 - ![Settings](/images/portfolio/nhl/gameflow_02.png) {.col-3 .row-1}
 - Navigating game highlights through the shot pressure chart in the Mobile App.{.caption .col-12}
-{.grid .well .full-width}
+{.grid .well .full-bleed}
 
 
 - ![PiP keeps an eye on the game](/images/portfolio/nhl/gameflow_05.png) {.col-9 .row-2}
@@ -133,7 +133,7 @@ My role as director was assembling the team of designers, prototypers, and resea
 
 To secure buy-in from NHL and Disney leadership we needed to shop the feature in context. We built a VisionType in Keynote to walk execs through the experience. It also facilitated collaboration with services and client engineering. Our Apple developers in particular were eager to build new PiP capabilities in TVOs, and experiment with synchronization capabilities between Apple devices.
 
-<video src="/images/portfolio/nhl/GameFlow-Demo.mp4" controls playsinline muted autoplay autoplay="autoplay" class="full-width"></video>
+<video src="/images/portfolio/nhl/GameFlow-Demo.mp4" controls playsinline muted autoplay autoplay="autoplay" class="full-bleed"></video>
 
 [GameFlow™ Press Release](https://www.nhl.com/news/nhl-launching-gameflow-interactive-experience-312169252)
 

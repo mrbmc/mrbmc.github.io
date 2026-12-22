@@ -32,7 +32,7 @@ timeline: 2018-2020
 
 {.sticky-nav #subnav}
 
-![Disney+ Welcome on All Devices](/images/portfolio/disney-growth/disney-growth-device-cluster.png){.full-width-grid style="object-fit:contain;"}
+![Disney+ Welcome on All Devices](/images/portfolio/disney-growth/disney-growth-device-cluster.png){.full-bleed style="object-fit:contain;"}
 
 | Role                            | Responsibilities                                                                     | Team                                                         | Timeline            |
 | :------------------------------ | :----------------------------------------------------------------------------------- | :----------------------------------------------------------- | :------------------ |
@@ -161,7 +161,7 @@ Example Pod{.caption}
 
 Each pod was able to create their own ways of working, but generally, they found a 2 week cadence of ceremonies to stay in sync, prioritize work, flatten issues, and break out working groups.
 
-![Pods](/images/portfolio/disney-growth/pod-cadence.svg)  {.full-width}
+![Pods](/images/portfolio/disney-growth/pod-cadence.svg)  {.full-bleed}
 
 
 #### Outcomes
@@ -503,7 +503,7 @@ With the trust and credibility we had earned in the launch phase coupled with th
 
 We also had a list of 6 viable ideas to prototype and test with users.
 
-![](/images/portfolio/disney-growth/bundle-workshop-wireframes.jpg){.full-width}
+![](/images/portfolio/disney-growth/bundle-workshop-wireframes.jpg){.full-bleed}
 
 ## Chapter 4: Descent {#descent .section}
 

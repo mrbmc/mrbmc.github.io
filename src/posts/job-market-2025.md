@@ -18,7 +18,7 @@ I learned a lot about keys recently when a broken software intercom in my condo 
 * ![Key anatomy](/images/blog/key-warding-notches.png){style="height:100%;object-fit:cover;"} {.col-4}
 * ![Bitting Cuts](/images/blog/key-biting-wards.png){style="height:100%;object-fit:cover;"} {.col-4}
 
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 The jagged teeth running along the top edge (and sometimes side) of the key may look random. They are actually a steady pattern of "bitting" cuts made in the key blade. The shape of that ridge-line fits the "bits" inside the latch mechanism. The bits form a gate that prevents the key from turning the latch. When the key cuts don't match the gate shape, the latch stays locked. Most locks have between 4 and 8 bits with fixed lengths ranging from 0 to 7 in depth. Locksmiths use a code, e.g. 167530, that describes the order and depth of cuts to match a lock.
 

@@ -21,17 +21,24 @@ timeline: 2019-2023
 
 In 2019, Disney launched Disney+ with a commercial software stack and a founding enterprise design team of two. Within four years, that team grew to 16 and the software stack was almost entirely custom-built. The platform we designed operated Disney+, ESPN+, Hulu, and Star+, **saved Disney $80M annually**, and supported **25% year-over-year MRR growth** across a combined **subscriber base of 130M+**.
 
-This is the story of how we got there.
+This is the story of how I built the team, program, and products that got there.
 
-| Role & Responsibility | Team | Timeline | Impact |
-| --- | --- | --- | --- |
-| **Sr. Director, Product Design**<br>Team budgeting, hiring, people management, and organization design. Design strategy. Stakeholder & Partner management. Culture cultivation. | 11 FTE Designers + 1 Program Manager + 6 Design Contractors | Jan 2019 - Aug 2023 | • Saved **$80M** p/a in operating costs<br>• Supported **25% YoY growth in MRR** |
+| Role & Responsibility | Team | Timeline |
+| --- | --- | --- |
+| **Sr. Director, Product Design**<br>Team budgeting, hiring, people management, and organization design. Design strategy. Stakeholder & Partner management. Culture cultivation.| 11 FTE Designers + 1 Program Manager + 6 Design Contractors | Jan 2019 - Aug 2023 |
 
 {.rotate #summary}
  
-![SSO Gates](/images/portfolio/disney-enterprise/optumus-mockup.jpg){.full-width-grid}
+* [Mission](#mission)
+* [Team](#team)
+* [Program](#program)
+* [Products](#design)
+* [Outcomes](#outcomes)
+{#subnav .sticky-nav}
 
-## The Scale
+![SSO Gates](/images/portfolio/disney-enterprise/optumus-mockup.jpg) {.full-bleed}
+
+## The Mission{#mission}
  
 We didn't build internal tools. We built an entire industry of software, the equivalent of Zendesk, Braze, Optimizely, Conviva, and Tableau, from scratch, simultaneously, with a team that peaked at 16 designers and was never fully staffed.
 
@@ -53,7 +60,7 @@ The platform saved Disney $80M annually. We built it on a shoestring.
 | Personalized Messaging | Braze |
 | Advertising Platform | Google AdSense + Amazon Advertising |
 
-<div id="treemap-container" class="full-width-grid"></div>
+<div id="treemap-container" class="full-bleed"></div>
 
 * Active
 * Legacy
@@ -61,7 +68,7 @@ The platform saved Disney $80M annually. We built it on a shoestring.
 
 ---
 
-## The Team
+## The Team{#team}
 
 
 ![linda](/images/portfolio/disney-enterprise/exd-team-linda.png)![caroline](/images/portfolio/disney-enterprise/exd-team-caroline.png)![dan](/images/portfolio/disney-enterprise/exd-team-dan.png)![alexaf](/images/portfolio/disney-enterprise/exd-team-alexaf.png)![daria](/images/portfolio/disney-enterprise/exd-team-daria.png)![takeem](/images/portfolio/disney-enterprise/exd-team-takeem.png)![alexac](/images/portfolio/disney-enterprise/exd-team-alexac.png)![jenny](/images/portfolio/disney-enterprise/exd-team-jenny.png)![willet](/images/portfolio/disney-enterprise/exd-team-willet.png)![sarah](/images/portfolio/disney-enterprise/exd-team-sarah.png)![kda](/images/portfolio/disney-enterprise/exd-team-kda.png)![cathy](/images/portfolio/disney-enterprise/exd-team-cathy.png)![carol](/images/portfolio/disney-enterprise/exd-team-carol.png)![jon](/images/portfolio/disney-enterprise/exd-team-jon.png)![agency](/images/portfolio/disney-enterprise/exd-team-agency.png)
@@ -92,7 +99,7 @@ Aligning our team with these business areas enabled long lived product teams tha
  
 ---
 
-## Building the Program on Our Own Terms
+## Building the Program on Our Own Terms{#program}
  
 My leadership chain never funded the program directly, so I built a market instead. When SVPs from data, customer success, and other parts of the business needed design help, I had one answer: the cost is a headcount. If the work was valuable enough to ask for, it was valuable enough to staff. That model grew the team from 2 to 16 designers without relying on a centralized design budget.
 
@@ -120,7 +127,7 @@ We ran that play repeatedly. Early wins created gravitational pull and teams tha
 
 ---
  
-## The Products {#products}
+## The Products {#design}
 
 Enterprise software doesn't have to feel like enterprise software. We designed every product to the standard of the best consumer tools - Dropbox, GSuite, Basecamp - because the 5,000 cast members using these products every day showed up better with quality tools, and because design quality was how we earned our seat at the table. 
 
@@ -143,7 +150,7 @@ The first sale drove 250,000 ESPN+ signups over a single weekend and collapsed a
 - ![props 2](/images/portfolio/disney-enterprise/props-list.jpg)  {.col-4}
 - ![genie 2](/images/portfolio/disney-enterprise/genie-campaign.png) {.col-8 .row-2}
 - ![genie 1](/images/portfolio/disney-enterprise/genie-offers.jpg) {.col-4}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 #### Support Agent Tools{#baymax}
 
@@ -156,7 +163,7 @@ The tool **saved Disney $20M annually** in operating expenses by shortening case
 - ![Support Agent Portal](/images/portfolio/disney-enterprise/baymax-customer.jpg) {.col-8 .row-2}
 - ![Support Agent Portal](/images/portfolio/disney-enterprise/baymax-search_results.png) {.col-4}
 - ![Support Agent Portal](/images/portfolio/disney-enterprise/baymax-cancel.png) {.col-4}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 #### Lifecycle Messaging{#galaxy}
 
@@ -167,7 +174,7 @@ The platform supported email, push notifications, and SMS across the entire Disn
 - ![Messag Localization](/images/portfolio/disney-enterprise/galaxy-localization-1.png) {.col-6}
 - ![Personalized Messaging](/images/portfolio/disney-enterprise/galaxy-v1.png){style="object-fit:contain;max-height:none;"} {.col-6 .row-2}
 - ![Push Messaging](/images/portfolio/disney-enterprise/galaxy-push.png){style="object-fit:contain;"} {.col-6}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 ### Content Platform{#content-tools}
 
@@ -189,7 +196,7 @@ Engagement and conversion lift followed.
 - ![Content Targeting](/images/portfolio/disney-enterprise/polaris-collection.png) {.col-8 .row-2 .contain}
 - ![Content Targeting](/images/portfolio/disney-enterprise/polaris-edit_cta.png) {.col-4 .contain .addLightbox}
 - ![Content Targeting](/images/portfolio/disney-enterprise/polaris-browse.jpg) {.col-4 .contain .addLightbox}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 #### Translation Dictionary
 
@@ -201,7 +208,7 @@ The emergent use case was the most telling. Editors and engineers discovered the
 
 - ![String Dictionary](/images/portfolio/disney-enterprise/cypher-dictionary.png) {.col-6 .contain .addLightbox}
 - ![Dictionary Library](/images/portfolio/disney-enterprise/cypher-keys.png) {.col-6 .contain .addLightbox}
-{.grid .well}
+{.grid .well .full-bleed}
 
 ### Business Intelligence{#analytics}
 
@@ -218,7 +225,7 @@ The tool **saved Disney $30M annually** over comparable third-party products.
 - ![Streaming QoS Analysis](/images/portfolio/disney-enterprise/optumus-session.png) {.col-8 .row-2}
 - ![Streaming QoS Analysis](/images/portfolio/disney-enterprise/optumus-dashboard.png) {.col-4 .contain}
 - ![Streaming QoS Analysis](/images/portfolio/disney-enterprise/optumus-spotlight.png) {.col-4 .contain}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 #### Experimentation, A/B Testing, Feature Flagging {#weaponx}
 
@@ -228,7 +235,7 @@ Building it in-house **saved $5M annually** in licensing fees and gave Disney fu
 
 - ![Experimentation](/images/portfolio/disney-enterprise/weaponx-dashboard.jpg) {.col-6}
 - ![Experimentation](/images/portfolio/disney-enterprise/weaponx.png) {.col-6}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 #### Data Portal{#dataportal}
 
@@ -254,7 +261,7 @@ Adoption was a one-by-one migration that took years. The system eventually unifi
 - ![Navigation](/images/portfolio/disney-enterprise/trek-navigation.jpg) {.col-6 .row-2}
 - ![Buttons](/images/portfolio/disney-enterprise/trek-buttons.jpg) {.col-3}
 - ![Buttons](/images/portfolio/disney-enterprise/trek-buttons.jpg) {.col-3}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 
 ### Unified Platform Vision
@@ -276,11 +283,11 @@ We designed a vision-state for the full platform to make the case for design sys
 - ![Experimentation](/images/portfolio/disney-enterprise/new/experiment-detail.png) {.col-4}
 - ![Advertising](/images/portfolio/disney-enterprise/new/ads-mission-control-scheduling.png) {.col-4}
 - ![Developer Productivity](/images/portfolio/disney-enterprise/new/dev-portal.png) {.col-4}
-{.grid .well .full-width-grid}
+{.grid .well .full-bleed}
 
 ----
 
-## Outcomes
+## Outcomes{#outcomes}
 
 The platform **saved Disney $80M annually** because dozens of tools each replaced a paid contract, shortened an expensive process, or unlocked a capability that didn't exist before.
 

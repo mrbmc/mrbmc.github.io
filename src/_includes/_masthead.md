@@ -1,4 +1,4 @@
-{% section "masthead","full-width-grid" %}
+{% section "masthead","full-bleed" %}
 
 # {{title}} {data-parallax="50"}
 

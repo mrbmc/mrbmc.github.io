@@ -28,7 +28,8 @@
   }
 
   &.full-width,
-  &.full-width-grid {
+  &.full-width-grid,
+  &.full-bleed {
     border-radius: 0;
   }
   &[class~="full-width"] {
@@ -38,11 +39,15 @@
 }
 
 .hero {
-    padding-top: var(--gutter);
-    padding-bottom: var(--gutter);
+    padding: var(--gutter-xl);
 
     background: var(--accent-background);
     color: var(--accent-foreground);
+
+    h1,h2,h3,h4,h5,strong {
+      color: var(--accent-emphasized);
+    }
+
     a {
       color: var(--accent-emphasized);
     }
@@ -118,8 +123,8 @@ table {
   }
 
   &.rotate {
-    display: grid;
-    grid-template-columns: 1fr 3fr;
+  display: grid;
+  grid-template-columns: 1fr 3fr;
     thead,tbody {
         display: grid;
         tr {

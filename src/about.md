@@ -7,7 +7,7 @@ permalink: /about/
 cssfile: "css/pages/about.css"
 ---
 
-{% section "bio","full-width-grid grid" %}
+{% section "bio","full-bleed grid" %}
 
 # Ridding the World of Crummy Software{.blur-in .col-7 .slide-up}
 
@@ -40,7 +40,7 @@ I'm Brian, a design leader who builds teams and products from scratch. Over 20 y
 
 {% include "about_principles.md" %}
 
-----
+&nbsp;
 
 {% include "about_leadership.md" %}
 

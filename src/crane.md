@@ -8,7 +8,7 @@ cssfile: "css/pages/home.css"
 hidefooter: true
 ---
 
-{% section "masthead","full-width-grid" %}
+{% section "masthead","full-bleed" %}
 
 # Brian McConnell {.blur-in}
 

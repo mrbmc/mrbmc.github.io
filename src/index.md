@@ -8,7 +8,7 @@ cssfile: "css/pages/home.css"
 hidefooter: true
 ---
 
-{% section "masthead","full-width-grid" %}
+{% section "masthead","full-bleed" %}
 
 # I level up design teams to drive business outcomes.{.blur-in}
 
@@ -20,11 +20,11 @@ hidefooter: true
 
 {% endsection %}
 
-## Work{.full-width-grid .blur-in}
+## Work{.full-bleed .blur-in}
 
 {% include "_project-list.md", 
 	collection: collections.work, 
 	count:6,
 	id: "projects", 
-	class: "full-width-grid blur-in",
+	class: "full-bleed blur-in",
 	summary: false %}

@@ -9,10 +9,6 @@
 body.project {
 
     #main {
-        display: flex;
-        flex-direction: column;
-        padding-top:0;
-
         #masthead {
             .description,.summary {
                 max-width: lib.$grid-width;
