@@ -39,6 +39,7 @@
 
     // SEMANTIC TOKENS
     // ------------------------------------------------------------
+
     --body-background:       var(--off-white);
     --body-foreground:       var(--gray-dark);
     --body-emphasized:       var(--black);
@@ -55,6 +56,8 @@
     --accent-foreground:       var(--gray-light);
     --accent-emphasized:       var(--white);
     
+    --on-primary:           var(--off-white);
+
     --border-color:          var(--gray-mid);
     
     --link-color:            var(--body-foreground);
@@ -108,7 +111,6 @@
 }
 @media screen and (prefers-color-scheme: dark) {
     :root {
-        --primary:      #{lib.$primary-inverse};
 
         // SEMANTIC TOKENS
         // ------------------------------------------------------------

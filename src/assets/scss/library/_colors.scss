@@ -28,7 +28,7 @@ $_orange:               hsl(19,100%,40%);
 // SEMANTIC MAPPING
 $primary:               $_indigo;
 $primary-hue:           238;
-$primary-inverse:       #5A5FE2;
+$primary-inverse:       $_indigo;
 $secondary:             $_pink;
 $tertiary:              $_teal;
 $quaternary:            $_yellow;

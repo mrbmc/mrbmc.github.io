@@ -29,7 +29,8 @@ body.home {
       align-items: flex-start;
       justify-content: center;
       h1,h2,h3,p {
-        width: 50%;
+        max-width: 30ch;
+        text-wrap: pretty;
       }
       p.large-type {
         font-size: calc(1rem * pow(var(--type-scale), 1));

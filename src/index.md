@@ -2,7 +2,7 @@
 layout: layout.html
 bodyclass: home
 title: Design & Product Leadership
-description: Brian McConnell is a design executive with a unique background as a designer, founder, product manager, and engineer. He builds sustainable businesses by designing products that meet real human needs.
+description: Brian McConnell is a design executive and product leader with a background as a founder, product manager, and engineer. He builds design practices that deliver real business outcomes.
 eleventyExcludeFromCollections: false
 cssfile: "css/pages/home.css"
 hidefooter: false
@@ -10,7 +10,7 @@ hidefooter: false
 
 {% section "masthead","full-bleed" %}
 
-# I level up design teams to drive business outcomes.{.blur-in}
+# Design executive and product leader who builds design practices that deliver real business outcomes.{.blur-in}
 
 <!-- * [Portfolio](/portfolio/)
 * [How I Work](/about/)

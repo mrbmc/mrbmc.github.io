@@ -1,15 +1,15 @@
 ---
 layout: layout.html
 bodyclass: about
-title: Design & Product Leadership
-description: Brian McConnell is a design executive with a unique background as a designer, founder, product manager, and engineer. He builds sustainable businesses by designing products that meet real human needs.
+title: About
+description: Brian McConnell treats design judgement as a business skill. Over 20 years he has scaled design orgs from zero, shipped products to 130M+ users, and helped drive outcomes from a $55M acquisition to a $4B exit.
 permalink: /about/
 cssfile: "css/pages/about.css"
 ---
 
 {% section "bio","full-bleed grid" %}
 
-# Ridding the World of Crummy Software{.blur-in .col-7 .slide-up}
+# Design Judgement Is A Business Skill {.blur-in .col-7 .slide-up}
 
 I'm Brian, a design leader who builds teams and products from scratch. Over 20 years I've scaled design orgs from zero, shipped products to 130M+ users, and helped drive outcomes from a $55M acquisition to a $4B exit.<br /><br />Father 👧🏻 👦🏻, [cyclist](https://www.strava.com/athletes/773650) 🚲, [divemaster](https://www.steelgills.com) 🤿, [chef](https://www.fusionfamilyfeast.com/) 👨‍🍳{.large-type .blur-in .slide-up .col-7}
 
