@@ -5,23 +5,23 @@
 @font-face {
   font-family: "Monument";
   font-weight: lib.$base-font-weight;
-  src: url('/css/fonts/ABCMonumentGrotesk-Regular-Trial.woff2');
+  src: url('/css/fonts/ABCMonumentGrotesk-Light-Trial.woff2');
 }
 @font-face {
   font-family: "Monument";
   font-weight: lib.$bold-font-weight;
-  src: url('/css/fonts/ABCMonumentGrotesk-Bold-Trial.woff2');
+  src: url('/css/fonts/ABCMonumentGrotesk-Medium-Trial.woff2');
 }
 
 @font-face {
   font-family: "Montreal";
   font-weight: lib.$base-font-weight;
-  src: url('/css/fonts/PPNeueMontreal-Medium.woff2');
+  src: url('/css/fonts/PPNeueMontreal-Book.woff2');
 }
 @font-face {
   font-family: "Montreal";
   font-weight: lib.$bold-font-weight;
-  src: url('/css/fonts/PPNeueMontreal-Bold.woff2');
+  src: url('/css/fonts/PPNeueMontreal-Medium.woff2');
 }
 
 @font-face {
@@ -53,25 +53,13 @@
 
 @font-face {
   font-family: "Pelikan";
-  font-weight: 300;
-  font-display: swap;
-  src: url('/css/fonts/ABCPelikan-Light-Trial.woff2');
-}
-@font-face {
-  font-family: "Pelikan";
-  font-weight: 400;
+  font-weight: lib.$base-font-weight;
   font-display: swap;
   src: url('/css/fonts/ABCPelikan-Book-Trial.woff2');
 }
 @font-face {
   font-family: "Pelikan";
-  font-weight: 600;
-  font-display: optional;
-  src: url('/css/fonts/ABCPelikan-Medium-Trial.woff2');
-}
-@font-face {
-  font-family: "Pelikan";
-  font-weight: 700;
+  font-weight: lib.$bold-font-weight;
   font-display: optional;
   src: url('/css/fonts/ABCPelikan-Bold-Trial.woff2');
 }

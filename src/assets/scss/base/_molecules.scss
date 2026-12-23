@@ -69,18 +69,21 @@ blockquote,.blockquote {
 }
 
 .button, button {
-    background: var(--primary);
-    color: var(--on-primary);
 
     display: inline-block;
     padding: .5em var(--gutter);
     border-radius: var(--radius);
     text-decoration: none;
-    border: none;
-    // box-shadow: inset 0px 1px 1px 0px var(--white-semi), lib.$shadow;
-    box-shadow: lib.$shadow;
+    border: 1px solid var(--body-emphasized);
 
     font-size: 1rem;
+
+    &.primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: transparent;
+      box-shadow: lib.$shadow;
+    }
 
     &:hover {
       color: var(--on-primary);

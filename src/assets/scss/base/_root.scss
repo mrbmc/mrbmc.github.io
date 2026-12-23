@@ -55,10 +55,10 @@
     --accent-foreground:       var(--gray-light);
     --accent-emphasized:       var(--white);
     
-        --border-color:          var(--gray-mid);
-     
-        --link-color:            var(--body-foreground);
-        --link-color-hover:      var(--primary);
+    --border-color:          var(--gray-mid);
+    
+    --link-color:            var(--body-foreground);
+    --link-color-hover:      var(--primary);
 
     // theater components are always in dark mode
     --theater-background:    var(--black);
@@ -137,7 +137,7 @@
     };
 }
 ::selection {
-    background: var(--quaternary);
+    background: var(--secondary);
 }
 html {
     scroll-behavior: smooth;

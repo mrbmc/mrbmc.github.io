@@ -15,10 +15,10 @@ body.portfolio {
   #work.project-list {
     article.project.col-6 {
       @media (min-width: 1280px) {
-        grid-column: span 4;
+        // grid-column: span 4;
       }
       @media (min-width: 1600px) {
-        grid-column: span 3;
+        // grid-column: span 3;
       }
     }
   }

@@ -52,7 +52,7 @@
 
   #menu {
     display: flex;
-    gap: var(--gutter);
+    gap: calc(var(--gutter) * 0.5);
 
     a {
       -webkit-backface-visibility: hidden;
